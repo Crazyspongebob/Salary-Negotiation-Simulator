@@ -1,0 +1,188 @@
+{
+  "common": {
+    "start": "开始",
+    "next": "下一步",
+    "back": "返回",
+    "submit": "提交",
+    "send": "发送",
+    "loading": "加载中...",
+    "tryAgain": "再试一次",
+    "goHome": "回到首页",
+    "share": "分享"
+  },
+  "home": {
+    "title": "薪资谈判模拟器",
+    "subtitle": "在真实面试前，与AI招聘人员练习薪资谈判。",
+    "dontLeave": "别让你的",
+    "onTheTable": "软妹币白白流失。",
+    "startPracticing": "开始练习 →",
+    "features": {
+      "bosses": {
+        "title": "3种AI老板性格",
+        "description": "与强势、中立或支持的招聘者练习"
+      },
+      "coaching": {
+        "title": "实时指导",
+        "description": "在谈判过程中获得即时战术反馈"
+      },
+      "marketData": {
+        "title": "市场数据洞察",
+        "description": "用真实薪资基准支持你的要求"
+      }
+    }
+  },
+  "setup": {
+    "title": "选择你的谈判场景",
+    "subtitle": "选择HR类型、职位和地点，开始你的薪资谈判练习",
+    "jobRole": "职位",
+    "location": "地点",
+    "selectBoss": "选择你的HR",
+    "viewMarketBrief": "查看市场简报 →",
+    "selectBossToContinue": "请选择HR类型以继续"
+  },
+  "boss": {
+    "pushy": {
+      "name": "沈傲霜",
+      "description": "强势的人力资源总监，雷厉风行，不轻易让步。"
+    },
+    "neutral": {
+      "name": "黄豆豆",
+      "description": "温和的招聘经理，专业公正，愿意协商。"
+    },
+    "supportive": {
+      "name": "苏念卿",
+      "description": "温暖的HRBP，真诚帮助你争取更好待遇。"
+    },
+    "difficulty": {
+      "easy": "简单",
+      "medium": "中等",
+      "hard": "困难"
+    }
+  },
+  "roles": {
+    "softwareEngineer": "软件工程师",
+    "productManager": "产品经理",
+    "dataScientist": "数据科学家",
+    "uiDesigner": "UI/UX设计师"
+  },
+  "locations": {
+    "beijing": "北京",
+    "shanghai": "上海",
+    "shenzhen": "深圳"
+  },
+  "marketBrief": {
+    "title": "市场简报",
+    "negotiatingWith": "正在与",
+    "backToSelection": "← 返回选择",
+    "salaryRange": "薪资范围",
+    "annualBaseSalary": "年度基本工资",
+    "marketMedian": "市场中位数",
+    "targetForNegotiation": "谈判目标",
+    "marketTrend": "市场趋势",
+    "totalCompensation": "总薪酬",
+    "baseBonusEquity": "基本工资 + 奖金 + 股权",
+    "compensationBreakdown": "总薪酬明细",
+    "baseSalary": "基本工资",
+    "bonus": "奖金",
+    "equityAnnual": "股权（年度）",
+    "tipsFor": "💡 与以下对象谈判的技巧",
+    "startNegotiation": "开始谈判 →",
+    "trend": {
+      "up": "市场上涨 - 谈判的好时机！",
+      "down": "市场降温 - 需要策略性。",
+      "stable": "市场条件稳定。",
+      "unknown": "市场趋势未知。"
+    },
+    "bossTips": {
+      "pushy": {
+        "tip1": "💪 坚定你的价值",
+        "tip2": "🎯 用数据支持你的要求",
+        "tip3": "⏸️ 回应前先暂停",
+        "tip4": "🚫 不要接受压力策略"
+      },
+      "neutral": {
+        "tip1": "📊 准备市场数据",
+        "tip2": "🤝 与老板建立关系",
+        "tip3": "🎯 争取市场领先报价",
+        "tip4": "💬 清晰自信地沟通"
+      },
+      "supportive": {
+        "tip1": "🌟 真诚热情",
+        "tip2": "📈 展示成长潜力",
+        "tip3": "🤝 建立合作伙伴关系",
+        "tip4": "💰 别害怕要求更多"
+      }
+    }
+  },
+  "chat": {
+    "difficulty": "难度",
+    "round": "轮次",
+    "currentOffer": "当前报价",
+    "annualTotalCompensation": "年度总薪酬",
+    "negotiationBeginning": "谈判即将开始...",
+    "typeMessage": "输入你的消息...",
+    "pressEnter": "按Enter发送，Shift+Enter换行",
+    "maxRounds": "至少5轮"
+  },
+  "coach": {
+    "title": "谈判教练",
+    "realTimeGuidance": "实时AI指导",
+    "liveFeedback": "实时反馈",
+    "startNegotiationForTips": "开始谈判以获得实时教练提示！",
+    "marketPosition": "市场位置",
+    "positionVsMarket": "相对于市场位置",
+    "marketMedian": "市场中位数",
+    "yourOffer": "你的报价",
+    "difference": "差异",
+    "moneyLeftOnTable": "桌上剩余金额",
+    "gettingGreatDeal": "你得到了很好的交易！",
+    "bitMoreRoom": "还有一些谈判空间",
+    "significantRoom": "有很大改进空间",
+    "tipTryMore": "💡 提示：试着要求更多。研究表明大多数候选人都会把钱留在桌上！",
+    "quickTips": "🎯 快速谈判技巧",
+    "tipSpecific": "• 数字要具体",
+    "tipMarketData": "• 利用市场数据作为杠杆",
+    "tipActiveListening": "• 练习积极倾听",
+    "tipSilence": "• 不要害怕沉默",
+    "excellent": "优秀！",
+    "good": "良好",
+    "average": "一般",
+    "belowMarket": "低于市场"
+  },
+  "complete": {
+    "title": "谈判完成！",
+    "finalOffer": "最终报价",
+    "summary": "总结",
+    "completedRounds": "你完成了",
+    "roundsOfNegotiation": "轮谈判。",
+    "marketMedian": "市场中位数",
+    "startNew": "开始新的谈判"
+  },
+  "analysis": {
+    "title": "谈判分析",
+    "analyzing": "正在分析你的谈判...",
+    "totalScore": "总分",
+    "moneyLeftOnTable": "桌上剩余金额",
+    "scoreBreakdown": "分数明细",
+    "preparation": "准备",
+    "execution": "执行",
+    "marketAwareness": "市场意识",
+    "salaryComparison": "薪资比较",
+    "tacticsUsed": "使用的策略",
+    "strengths": "优势",
+    "areasToImprove": "需要改进的地方",
+    "missedOpportunities": "错失的机会",
+    "suggestions": "下次建议",
+    "bossPersonalityAnalysis": "HR性格分析",
+    "tryAgain": "再试一次",
+    "shareResults": "分享结果",
+    "noSession": "未提供会话ID",
+    "failedToLoad": "加载分析失败。请再试一次。",
+    "somethingWentWrong": "出错了",
+    "oops": "糟糕！",
+    "shareTitle": "我的谈判结果",
+    "shareText": "我在薪资谈判模拟器中得了",
+    "inSimulator": "分！",
+    "linkCopied": "链接已复制到剪贴板！"
+  }
+}

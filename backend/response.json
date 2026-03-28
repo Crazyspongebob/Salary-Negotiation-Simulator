@@ -1,0 +1,33 @@
+{
+  "choices": [
+    {
+      "finish_reason": "length",
+      "index": 0,
+      "logprobs": null,
+      "matched_stop": null,
+      "message": {
+        "content": null,
+        "reasoning_content": "用户说：“你好，我是沈傲霜，请简单跟我打个招呼。”\n\n用户自我介绍为\"沈傲霜\"，这听起来像是一个中文名字，可能是虚构的或来自某种作品（如游戏、小说等）。我需要以友好、简单的方式回应。\n\n关键点：\n1. 用户要求简单打招呼\n2. 用户自称沈傲霜\n3. 应该保持礼貌和友好\n\n回应策略：\n- 称呼对方的名字（沈傲霜）\n- 简单问候",
+        "role": "assistant",
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1774649532,
+  "id": "fe83681c-d6c2-4348-b15c-e796801939cb",
+  "metadata": {
+    "weight_version": "default"
+  },
+  "model": "kimi-k2.5",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 21,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0,
+    "total_tokens": 121
+  },
+  "provider": "UCloud",
+  "is_fallback": false,
+  "aiping_id": "cc896d5e-01c7-4c2c-93ea-81b5b9ec49c6"
+}

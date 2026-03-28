@@ -1,0 +1,426 @@
+{
+  "roles": [
+    {
+      "id": "software-engineer",
+      "name": "Software Engineer",
+      "locations": {
+        "beijing": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 180000,
+              "max": 320000,
+              "median": 250000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 50000,
+              "median": 25000
+            },
+            "equity": {
+              "min": 0,
+              "max": 100000,
+              "median": 30000
+            }
+          },
+          "negotiationDifficulty": "medium",
+          "marketTrend": "up",
+          "keyFactors": [
+            "Technical skills in high demand",
+            "Strong competition for top talent",
+            "Remote work opportunities increasing",
+            "Stock options common in tech companies"
+          ]
+        },
+        "shanghai": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 190000,
+              "max": 340000,
+              "median": 260000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 55000,
+              "median": 28000
+            },
+            "equity": {
+              "min": 0,
+              "max": 110000,
+              "median": 35000
+            }
+          },
+          "negotiationDifficulty": "medium",
+          "marketTrend": "up",
+          "keyFactors": [
+            "Highest salaries in China",
+            "International companies abundant",
+            "Fintech sector booming",
+            "Strong startup ecosystem"
+          ]
+        },
+        "shenzhen": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 175000,
+              "max": 310000,
+              "median": 245000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 48000,
+              "median": 24000
+            },
+            "equity": {
+              "min": 0,
+              "max": 95000,
+              "median": 28000
+            }
+          },
+          "negotiationDifficulty": "medium",
+          "marketTrend": "up",
+          "keyFactors": [
+            "Hardware and software integration focus",
+            "Tech giants headquartered here",
+            "Innovation-driven market",
+            "Competitive equity packages"
+          ]
+        }
+      }
+    },
+    {
+      "id": "product-manager",
+      "name": "Product Manager",
+      "locations": {
+        "beijing": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 160000,
+              "max": 280000,
+              "median": 220000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 45000,
+              "median": 22000
+            },
+            "equity": {
+              "min": 0,
+              "max": 85000,
+              "median": 25000
+            }
+          },
+          "negotiationDifficulty": "high",
+          "marketTrend": "stable",
+          "keyFactors": [
+            "Leadership experience valued highly",
+            "Bilingual skills premium",
+            "Product track record matters",
+            "Industry knowledge critical"
+          ]
+        },
+        "shanghai": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 170000,
+              "max": 300000,
+              "median": 235000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 50000,
+              "median": 25000
+            },
+            "equity": {
+              "min": 0,
+              "max": 95000,
+              "median": 28000
+            }
+          },
+          "negotiationDifficulty": "high",
+          "marketTrend": "stable",
+          "keyFactors": [
+            "International product experience premium",
+            "E-commerce expertise valued",
+            "Strategic thinking essential",
+            "Cross-functional leadership required"
+          ]
+        },
+        "shenzhen": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 155000,
+              "max": 270000,
+              "median": 210000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 42000,
+              "median": 20000
+            },
+            "equity": {
+              "min": 0,
+              "max": 80000,
+              "median": 23000
+            }
+          },
+          "negotiationDifficulty": "high",
+          "marketTrend": "stable",
+          "keyFactors": [
+            "Hardware product experience valued",
+            "Tech-savvy PMs preferred",
+            "Agile methodology expertise",
+            "User growth focus"
+          ]
+        }
+      }
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data Scientist",
+      "locations": {
+        "beijing": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 200000,
+              "max": 350000,
+              "median": 275000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 60000,
+              "median": 30000
+            },
+            "equity": {
+              "min": 0,
+              "max": 120000,
+              "median": 40000
+            }
+          },
+          "negotiationDifficulty": "low",
+          "marketTrend": "up",
+          "keyFactors": [
+            "AI/ML expertise in high demand",
+            "Advanced degree premium",
+            "Publication record valued",
+            "Framework mastery essential"
+          ]
+        },
+        "shanghai": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 210000,
+              "max": 370000,
+              "median": 290000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 65000,
+              "median": 33000
+            },
+            "equity": {
+              "min": 0,
+              "max": 130000,
+              "median": 45000
+            }
+          },
+          "negotiationDifficulty": "low",
+          "marketTrend": "up",
+          "keyFactors": [
+            "Finance sector opportunities",
+            "Highest compensation packages",
+            "Research roles available",
+            "International collaboration common"
+          ]
+        },
+        "shenzhen": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 195000,
+              "max": 340000,
+              "median": 270000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 58000,
+              "median": 29000
+            },
+            "equity": {
+              "min": 0,
+              "max": 115000,
+              "median": 38000
+            }
+          },
+          "negotiationDifficulty": "low",
+          "marketTrend": "up",
+          "keyFactors": [
+            "Hardware data science growing",
+            "IoT and sensor data focus",
+            "Real-time analytics valued",
+            "Manufacturing optimization demand"
+          ]
+        }
+      }
+    },
+    {
+      "id": "ui-designer",
+      "name": "UI/UX Designer",
+      "locations": {
+        "beijing": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 140000,
+              "max": 240000,
+              "median": 190000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 35000,
+              "median": 18000
+            },
+            "equity": {
+              "min": 0,
+              "max": 70000,
+              "median": 20000
+            }
+          },
+          "negotiationDifficulty": "medium",
+          "marketTrend": "stable",
+          "keyFactors": [
+            "Portfolio quality paramount",
+            "Design tool expertise required",
+            "User research skills valued",
+            "Mobile design experience premium"
+          ]
+        },
+        "shanghai": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 150000,
+              "max": 260000,
+              "median": 205000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 40000,
+              "median": 20000
+            },
+            "equity": {
+              "min": 0,
+              "max": 80000,
+              "median": 23000
+            }
+          },
+          "negotiationDifficulty": "medium",
+          "marketTrend": "stable",
+          "keyFactors": [
+            "Fashion and luxury design influence",
+            "International design standards",
+            "Brand experience expertise",
+            "Creative freedom opportunities"
+          ]
+        },
+        "shenzhen": {
+          "level": "Mid-Senior",
+          "ranges": {
+            "baseSalary": {
+              "min": 135000,
+              "max": 230000,
+              "median": 180000
+            },
+            "bonus": {
+              "min": 0,
+              "max": 32000,
+              "median": 16000
+            },
+            "equity": {
+              "min": 0,
+              "max": 65000,
+              "median": 18000
+            }
+          },
+          "negotiationDifficulty": "medium",
+          "marketTrend": "stable",
+          "keyFactors": [
+            "Hardware UI specialization",
+            "Consumer electronics focus",
+            "Prototyping skills essential",
+            "Manufacturing awareness valued"
+          ]
+        }
+      }
+    }
+  ],
+  "bosses": {
+    "pushy": {
+      "name": "Tough Negotiator",
+      "description": "This manager believes in starting low and only moving when pressured. They'll question your value and use tactics to make you feel uncertain about your worth.",
+      "tactics": [
+        "Start with lowball offers",
+        "Question your qualifications and experience",
+        "Emphasize budget constraints",
+        "Compare you unfavorably to other candidates",
+        "Use silence to make you uncomfortable",
+        "Express disappointment at counter-offers"
+      ],
+      "tips": [
+        "Stand firm on your research",
+        "Don't be intimidated by budget excuses",
+        "Focus on your unique value proposition",
+        "Be prepared to walk away",
+        "Document your achievements and market value",
+        "Stay confident despite pressure"
+      ]
+    },
+    "neutral": {
+      "name": "Fair Manager",
+      "description": "This manager takes a balanced approach to negotiations. They start reasonably below market median and are willing to negotiate in good faith to reach a mutually beneficial agreement.",
+      "tactics": [
+        "Start below median but within range",
+        "Open to reasonable counter-offers",
+        "Ask about your expectations",
+        "Provide clear rationale for offers",
+        "Willing to explain compensation structure",
+        "Consider total package, not just salary"
+      ],
+      "tips": [
+        "Come prepared with market data",
+        "Be respectful and professional",
+        "Focus on win-win solutions",
+        "Consider the entire compensation package",
+        "Ask about growth opportunities",
+        "Build rapport during negotiation"
+      ]
+    },
+    "supportive": {
+      "name": "Advocate Leader",
+      "description": "This manager wants you on their team and will work to get you fair compensation. They start higher in the range and advocate for you within the organization.",
+      "tactics": [
+        "Start near market median or higher",
+        "Share internal context about budget",
+        "Offer creative compensation solutions",
+        "Advocate for you with leadership",
+        "Be transparent about constraints",
+        "Focus on long-term relationship"
+      ],
+      "tips": [
+        "Express genuine interest in the role",
+        "Be honest about your priorities",
+        "Show enthusiasm for the team",
+        "Ask about career development",
+        "Build a connection beyond compensation",
+        "Be reasonable in your requests"
+      ]
+    }
+  }
+}

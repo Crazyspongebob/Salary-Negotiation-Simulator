@@ -1,0 +1,188 @@
+{
+  "common": {
+    "start": "Start",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Submit",
+    "send": "Send",
+    "loading": "Loading...",
+    "tryAgain": "Try Again",
+    "goHome": "Go Home",
+    "share": "Share"
+  },
+  "home": {
+    "title": "Salary Negotiation Simulator",
+    "subtitle": "Practice negotiating with AI recruiters before your real offer.",
+    "dontLeave": "Don't leave your",
+    "onTheTable": "RMB on the table.",
+    "startPracticing": "Start Practicing →",
+    "features": {
+      "bosses": {
+        "title": "3 AI Boss Personalities",
+        "description": "Practice with pushy, neutral, or supportive recruiters"
+      },
+      "coaching": {
+        "title": "Real-Time Coaching",
+        "description": "Get instant tactical feedback as you negotiate"
+      },
+      "marketData": {
+        "title": "Market Data Insights",
+        "description": "Back your asks with real salary benchmarks"
+      }
+    }
+  },
+  "setup": {
+    "title": "Choose Your Negotiation Scenario",
+    "subtitle": "Select a boss type, role, and location to begin your salary negotiation practice",
+    "jobRole": "Job Role",
+    "location": "Location",
+    "selectBoss": "Select Your Boss",
+    "viewMarketBrief": "View Market Brief →",
+    "selectBossToContinue": "Please select a boss type to continue"
+  },
+  "boss": {
+    "pushy": {
+      "name": "Pushy Patrick",
+      "description": "Aggressive negotiator who will pressure you to accept low offers."
+    },
+    "neutral": {
+      "name": "Neutral Nancy",
+      "description": "Fair negotiator who follows standard market practices."
+    },
+    "supportive": {
+      "name": "Supportive Sam",
+      "description": "Encouraging negotiator who wants you to succeed."
+    },
+    "difficulty": {
+      "easy": "Easy",
+      "medium": "Medium",
+      "hard": "Hard"
+    }
+  },
+  "roles": {
+    "softwareEngineer": "Software Engineer",
+    "productManager": "Product Manager",
+    "dataScientist": "Data Scientist",
+    "uiDesigner": "UI/UX Designer"
+  },
+  "locations": {
+    "beijing": "Beijing",
+    "shanghai": "Shanghai",
+    "shenzhen": "Shenzhen"
+  },
+  "marketBrief": {
+    "title": "Market Brief",
+    "negotiatingWith": "Negotiating with",
+    "backToSelection": "← Back to Selection",
+    "salaryRange": "Salary Range",
+    "annualBaseSalary": "Annual base salary",
+    "marketMedian": "Market Median",
+    "targetForNegotiation": "Target for negotiation",
+    "marketTrend": "Market Trend",
+    "totalCompensation": "Total Compensation",
+    "baseBonusEquity": "Base + Bonus + Equity",
+    "compensationBreakdown": "Total Compensation Breakdown",
+    "baseSalary": "Base Salary",
+    "bonus": "Bonus",
+    "equityAnnual": "Equity (Annual)",
+    "tipsFor": "💡 Tips for Negotiating with",
+    "startNegotiation": "Start Negotiation →",
+    "trend": {
+      "up": "Rising market - Good time to negotiate!",
+      "down": "Cooling market - Be strategic.",
+      "stable": "Stable market conditions.",
+      "unknown": "Market trend unknown."
+    },
+    "bossTips": {
+      "pushy": {
+        "tip1": "💪 Stand firm on your value",
+        "tip2": "🎯 Use data to back up your asks",
+        "tip3": "⏸️ Take pauses before responding",
+        "tip4": "🚫 Don't accept pressure tactics"
+      },
+      "neutral": {
+        "tip1": "📊 Come prepared with market data",
+        "tip2": "🤝 Build rapport with the boss",
+        "tip3": "🎯 Aim for market-leading offers",
+        "tip4": "💬 Communicate clearly and confidently"
+      },
+      "supportive": {
+        "tip1": "🌟 Be authentic and enthusiastic",
+        "tip2": "📈 Show growth potential",
+        "tip3": "🤝 Build a partnership mindset",
+        "tip4": "💰 Don't be afraid to ask for more"
+      }
+    }
+  },
+  "chat": {
+    "difficulty": "Difficulty",
+    "round": "Round",
+    "currentOffer": "Current Offer",
+    "annualTotalCompensation": "Annual Total Compensation",
+    "negotiationBeginning": "The negotiation will begin shortly...",
+    "typeMessage": "Type your message...",
+    "pressEnter": "Press Enter to send, Shift+Enter for new line",
+    "maxRounds": "At least 5 rounds"
+  },
+  "coach": {
+    "title": "Negotiation Coach",
+    "realTimeGuidance": "Real-time AI guidance",
+    "liveFeedback": "Live Feedback",
+    "startNegotiationForTips": "Start the negotiation to receive live coaching tips!",
+    "marketPosition": "Market Position",
+    "positionVsMarket": "Position vs Market",
+    "marketMedian": "Market Median",
+    "yourOffer": "Your Offer",
+    "difference": "Difference",
+    "moneyLeftOnTable": "Money Left on Table",
+    "gettingGreatDeal": "You're getting a great deal!",
+    "bitMoreRoom": "A bit more room to negotiate",
+    "significantRoom": "Significant room for improvement",
+    "tipTryMore": "💡 Tip: Try asking for more. Research shows most candidates leave money on the table!",
+    "quickTips": "🎯 Quick Negotiation Tips",
+    "tipSpecific": "• Be specific with numbers",
+    "tipMarketData": "• Use market data as leverage",
+    "tipActiveListening": "• Practice active listening",
+    "tipSilence": "• Don't be afraid of silence",
+    "excellent": "Excellent!",
+    "good": "Good",
+    "average": "Average",
+    "belowMarket": "Below Market"
+  },
+  "complete": {
+    "title": "Negotiation Complete!",
+    "finalOffer": "Final Offer",
+    "summary": "Summary",
+    "completedRounds": "You completed",
+    "roundsOfNegotiation": "rounds of negotiation.",
+    "marketMedian": "Market median",
+    "startNew": "Start New Negotiation"
+  },
+  "analysis": {
+    "title": "Negotiation Analysis",
+    "analyzing": "Analyzing your negotiation...",
+    "totalScore": "Total Score",
+    "moneyLeftOnTable": "Money Left on Table",
+    "scoreBreakdown": "Score Breakdown",
+    "preparation": "Preparation",
+    "execution": "Execution",
+    "marketAwareness": "Market Awareness",
+    "salaryComparison": "Salary Comparison",
+    "tacticsUsed": "Tactics Used",
+    "strengths": "Strengths",
+    "areasToImprove": "Areas to Improve",
+    "missedOpportunities": "Missed Opportunities",
+    "suggestions": "Suggestions for Next Time",
+    "bossPersonalityAnalysis": "Boss Personality Analysis",
+    "tryAgain": "Try Again",
+    "shareResults": "Share Results",
+    "noSession": "No session ID provided",
+    "failedToLoad": "Failed to load analysis. Please try again.",
+    "somethingWentWrong": "Something went wrong",
+    "oops": "Oops!",
+    "shareTitle": "My Negotiation Results",
+    "shareText": "I scored",
+    "inSimulator": "in the Salary Negotiation Simulator!",
+    "linkCopied": "Link copied to clipboard!"
+  }
+}
