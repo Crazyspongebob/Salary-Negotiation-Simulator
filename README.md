@@ -71,3 +71,9 @@ LLM_MODEL=kimi-k2.5
 ## 注意
 
 `Q-folder/` 含 API 密钥等敏感信息，已加入 `.gitignore`，请勿提交到公开仓库。
+
+---
+
+## 📄 License
+
+MIT — feel free to fork and adapt for your own interview practice tools.
